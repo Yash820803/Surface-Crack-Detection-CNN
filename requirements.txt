@@ -1,0 +1,6 @@
+# Requirements for 20_Surface_Crack_Detection_CNN
+# Install: pip3 install --break-system-packages numpy==1.26.4 matplotlib==3.9.2 scikit-learn==1.5.2 tensorflow==2.16.1
+numpy==1.26.4
+matplotlib==3.9.2
+scikit-learn==1.5.2
+tensorflow==2.16.1
